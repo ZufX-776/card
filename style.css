@@ -1,0 +1,27 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+.cards {
+  display: flex;
+  justify-content: space-between;
+}
+.card {
+  border: 1px solid;
+  width: 251px;
+  height: 420px;
+  border-radius: 5px;
+  text-align: center;
+}
+img {
+  width: 250px;
+  height: 180px;
+}
+button {
+  background-color: rgb(138, 9, 86);
+  border: none;
+  color: white;
+  width: 80px;
+  height: 20px;
+  border-radius: 5px;
+}
